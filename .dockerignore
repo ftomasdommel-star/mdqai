@@ -1,0 +1,31 @@
+# Dependencies
+node_modules
+*/node_modules
+
+# Build outputs
+frontend/build
+*.log
+
+# Development files
+.git
+.gitignore
+*.md
+!README.md
+
+# IDE
+.vscode
+.idea
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files (for security, use Docker secrets in production)
+.env.local
+.env.development
+.env.test
+
+# Testing
+coverage
+*.test.js
+*.spec.js

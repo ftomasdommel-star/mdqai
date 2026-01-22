@@ -1,0 +1,13 @@
+{
+  "name": "mdqai-app",
+  "version": "1.0.0",
+  "description": "MdqAi Full-Stack Web Application",
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "build:frontend": "cd frontend && npm run build",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  },
+  "author": "MdqAi",
+  "license": "MIT"
+}
